@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Campo Minado</title>
+  <meta name="description" content="Campo Minado clássico: descubra todas as células seguras sem detonar uma mina. Lógica em Python de verdade, rodando no navegador via Pyodide.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app">
+    <header class="topo">
+      <h1>Campo Minado</h1>
+      <div class="hud">
+        <span id="bandeiras">🚩 10</span>
+        <button id="btn-novo-jogo" class="botao botao-novo">Novo jogo</button>
+      </div>
+    </header>
+
+    <p id="mensagem" class="mensagem" hidden></p>
+
+    <main class="area-jogo">
+      <div id="tabuleiro" class="tabuleiro">
+        <p class="carregando">Carregando Python (Pyodide)…</p>
+      </div>
+    </main>
+
+    <button id="btn-modo" class="botao botao-modo">👆 Modo: Revelar</button>
+    <p class="instrucoes">Toque pra revelar. Segure/clique direito ou use o botão de modo pra marcar bandeira.</p>
+  </div>
+
+  <script src="vendor/pyodide/pyodide.js"></script>
+  <script src="web/main.js"></script>
+</body>
+</html>
